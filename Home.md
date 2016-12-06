@@ -5,7 +5,7 @@ Welcome to the cchaid wiki!
 ### **To install from R prompt:**
 
     install.packages("devtools")
-    devtools::install_github("username/packagename")
+    devtools::install_github("sriramab/cchaid")
 
 
 
