@@ -13,6 +13,8 @@ Welcome to the cchaid wiki!
 
 Your raw dataset should look like below ([or like here](https://github.com/sriramab/projectimages/blob/master/cchaid_dataset.jpg)), 
 
+![Snapshot of raw datafile](https://github.com/sriramab/projectimages/blob/master/cchaid_data.jpg)
+
 Note1:  First row indicating whether the column is nominal(n), ordinal(o), ignore_column(x), continuous(c)
 
 Note2: Second row containing the names of the columns should be plain text without any special symbols, no dashes, no hyphens.
@@ -23,7 +25,7 @@ Once you have prepared your dataset, then use the function `cc_define_file("aidw
     # stores your dataset into - mydata - after some cleaning 
 
 
-![Snapshot of raw datafile](https://github.com/sriramab/projectimages/blob/master/cchaid_data.jpg)
+
 
 
 ### **Sample Dataset:**
