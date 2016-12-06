@@ -18,3 +18,13 @@ Note1:  First row indicating whether the column is nominal(n), ordinal(o), ignor
 Note2: Second row containing the names of the columns should be plain text without any special symbols, no dashes, no hyphens.
 
 ![Snapshot of raw datafile](https://github.com/sriramab/projectimages/blob/master/cchaid_data.jpg)
+
+
+### **Sample Dataset:**
+
+    library(cchaid)
+    data(package="cchaid")
+    attach(cc_dataset)
+
+
+
