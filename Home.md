@@ -17,4 +17,4 @@ Note1:  First row indicating whether the column is nominal(n), ordinal(o), ignor
 
 Note2: Second row containing the names of the columns should be plain text without any special symbols, no dashes, no hyphens.
 
-![Snapshot of Raw Dataset](https://github.com/sriramab/projectimages/blob/master/cchaid_dataset.jpg)
+![Snapshot of raw datafile](https://github.com/sriramab/projectimages/blob/master/cchaid_small.jpg)
