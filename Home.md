@@ -21,7 +21,7 @@ Note2: Second row containing the names of the columns should be plain text witho
 
 Once you have prepared your dataset, then use the function `cc_define_file("aidwork3.txt")` where aidwork3.txt is your prepared dataset (tab-delimited).
 
-    mydata <- cc_define_file("aidwork3.txt")
+    > mydata <- cc_define_file("aidwork3.txt")
     # stores your dataset into - mydata - after some cleaning 
     > class(mydata)
     [1] "data.frame"
