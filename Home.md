@@ -23,6 +23,8 @@ Once you have prepared your dataset, then use the function `cc_define_file("aidw
 
     mydata <- cc_define_file("aidwork3.txt")
     # stores your dataset into - mydata - after some cleaning 
+    > class(mydata)
+    [1] "data.frame"
 
 
 
