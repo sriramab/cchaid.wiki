@@ -2,10 +2,10 @@ Welcome to the cchaid wiki!
 
 
 
-### **To install:**
+### **To install from R prompt:**
 
-    “install.packages("devtools")
-    devtools::install_github("username/packagename")”
+    install.packages("devtools")
+    devtools::install_github("username/packagename")
 
 
 
