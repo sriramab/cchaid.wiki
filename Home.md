@@ -1,6 +1,6 @@
 Welcome to the cchaid wiki!
 
-Your raw dataset should look like below ([or like here](https://github.com/sriramab/projectimages/blob/master/cchaid_dataset.jpg)).
+Your raw dataset should look like below ([or like here](https://github.com/sriramab/projectimages/blob/master/cchaid_dataset.jpg)), and the use the function `cc_define_file("aidwork3.txt")` to read in your daw data 
 
 Note1:  First row indicating whether the column in nominal(n), ordinal(o), do_not_consider(x), continuous(c)
 
