@@ -32,9 +32,13 @@ Once you have prepared your dataset, then use the function `cc_define_file("aidw
 
 ### **Sample Dataset:**
 
-    library(cchaid)
-    data(package="cchaid")
-    attach(cc_dataset)
+    > library(cchaid)
+    > data(package="cchaid")
+    > attach(cc_dataset)
+    > sample_data <- cc_dataset
+    # copies sample dataset into - sample_data 
+    > class(sample_data)
+    [1] "data.frame"
 
 
 
